@@ -1,1 +1,1 @@
-[Database Diagram](https://dbdiagram.io/d/61ad6f688c901501c0e193af)
+![Noteman Stevens Database Diagram](https://github.com/isaacsungpak/noteman-stevens/blob/main/database-diagram.png)
