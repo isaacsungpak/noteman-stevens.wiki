@@ -8,3 +8,12 @@ Logged-in users can create titled notebooks for organizing notes. They can also 
 Logged-in users can create, edit, and delete notes.
 Notes can be created on the home page, a general "all notes" page, and a more specific page that only displays the notes within a given notebook.
 Notes can be edited or deleted in both types of notes pages.
+Note edits are autosaved on each key stroke.
+
+# Search
+Users can utilize a search bar to find specific notes or notebooks.
+
+# Coming Soon
+* Tag creation
+* Adding tags to notebooks
+* Rich-text editing
